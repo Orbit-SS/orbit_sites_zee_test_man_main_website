@@ -1,0 +1,135 @@
+.portal {
+  background: #080808;
+  min-height: 100vh;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  padding: 56px 48px 40px;
+  border-bottom: 1px solid #1e1e1e;
+}
+
+.meta {
+  font-size: 10px;
+  letter-spacing: 0.18em;
+  color: #3a3a3a;
+  margin: 0 0 20px;
+  text-transform: uppercase;
+}
+
+.title {
+  font-size: clamp(32px, 6vw, 64px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #fff;
+  margin: 0 0 10px;
+  line-height: 1;
+}
+
+.sub {
+  font-size: 13px;
+  color: #555;
+  letter-spacing: 0.06em;
+  margin: 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1px;
+  background: #1a1a1a;
+  flex: 1;
+}
+
+.card {
+  background: #080808;
+  padding: 40px 36px 36px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.2s ease;
+}
+
+.card:hover {
+  background: #101010;
+}
+
+.accentBar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  opacity: 0;
+  transition: opacity 0.25s ease, width 0.3s ease;
+}
+
+.card:hover .accentBar {
+  opacity: 0.8;
+}
+
+.num {
+  font-size: 52px;
+  font-weight: 700;
+  color: #1c1c1c;
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.cardName {
+  font-size: 17px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0;
+  letter-spacing: 0.06em;
+}
+
+.tag {
+  font-size: 10px;
+  color: #444;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  border: 1px solid #222;
+  padding: 3px 9px;
+  width: fit-content;
+}
+
+.cardDesc {
+  font-size: 12px;
+  color: #666;
+  line-height: 1.65;
+  margin: 0;
+  flex: 1;
+}
+
+.arrow {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  color: #333;
+  margin-top: 8px;
+  transition: color 0.2s;
+}
+
+.card:hover .arrow {
+  color: #fff;
+}
+
+.foot {
+  padding: 20px 48px;
+  border-top: 1px solid #1a1a1a;
+  font-size: 10px;
+  color: #2a2a2a;
+  letter-spacing: 0.08em;
+}
+
+@media (max-width: 768px) {
+  .header { padding: 36px 24px 28px; }
+  .grid { grid-template-columns: 1fr; }
+  .card { padding: 32px 24px 28px; }
+  .foot { padding: 16px 24px; }
+}
